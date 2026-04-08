@@ -1,0 +1,177 @@
+/* Styles for Console Error Notifier Popup */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  width: 300px;
+  padding: 16px;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+header h1 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #222;
+}
+
+.clear-button {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.clear-button:hover {
+  background-color: #c82333;
+}
+
+#errorCount {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.errors-list {
+  flex-grow: 1;
+  overflow-y: auto;
+  margin-bottom: 0;
+}
+
+.empty-state {
+  text-align: center;
+  color: #999;
+  font-style: italic;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1;
+}
+
+.error-item {
+  background-color: white;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  border-left: 3px solid;
+}
+
+.error-item.error-error {
+  border-left-color: #dc3545;
+}
+
+.error-item.error-warn {
+  border-left-color: #ffc107;
+}
+
+.error-item.error-info {
+  border-left-color: #17a2b8;
+}
+
+.error-item.error-log {
+  border-left-color: #6c757d;
+}
+
+.error-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 12px;
+}
+
+.error-level {
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.error-level.error {
+  color: #dc3545;
+}
+
+.error-level.warn {
+  color: #856404;
+}
+
+.error-level.info {
+  color: #0c5460;
+}
+
+.error-level.log {
+  color: #383d41;
+}
+
+.error-time {
+  font-size: 11px;
+  color: #666;
+}
+
+.error-message {
+  font-size: 13px;
+  line-height: 1.4;
+  word-break: break-word;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.error-stack {
+  font-size: 11px;
+  color: #666;
+  font-family: monospace;
+  background-color: #f8f9fa;
+  padding: 4px 6px;
+  border-radius: 3px;
+  margin-bottom: 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.error-url {
+  font-size: 11px;
+  color: #6c757d;
+  font-style: italic;
+}
+
+/* Scrollbar styling */
+.errors-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.errors-list::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.errors-list::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.errors-list::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}

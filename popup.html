@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Console Error Notifier</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Console Error Notifier</h1>
+            <button id="clearErrors" class="clear-button">Clear Errors</button>
+        </header>
+
+        <div id="errorCount">0 errors detected</div>
+
+        <div id="errorsList" class="errors-list">
+            <!-- Errors will be dynamically inserted here -->
+            <div class="empty-state">No errors detected yet. Visit a webpage with console errors to see them here.</div>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
